@@ -1,0 +1,5 @@
+ultralytics==8.2.18
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+torch>=2.0.0
+torchvision>=0.15.0
